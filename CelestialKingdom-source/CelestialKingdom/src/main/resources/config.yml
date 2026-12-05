@@ -1,0 +1,28 @@
+# The Celestial Kingdom - configuration
+world-name: celestial_kingdom
+
+cooldowns:
+  halo-seconds: 120
+  halo-upgraded-seconds: 60
+  crown-seconds: 45
+
+ascension:
+  ticks: 100              # 5 seconds of rising before the golden portal opens
+  upgraded-ticks: 60
+  entry-requires-fragment: false   # true = entering also consumes a Celestial Fragment
+  exit-requires-fragment: true     # gates consume a Celestial Fragment (the Crown's wearer uses the Original Gate for free)
+
+judgment:
+  chance-per-second: 0.022         # roughly once every 45 s
+  damage: 1.0                      # half a heart
+  netherite-extra-per-piece: 0.5   # "No Netherite Protection"
+
+drops:
+  heavenly-tear-chance: 0.15       # breaking glowing golden blossoms (ochre froglights) in the Golden Gardens
+  shard-from-amethyst: true
+
+loot:
+  fragment-chance: 0.10            # Celestial Fragment in end city / ancient city / stronghold library / mansion chests
+
+recipes:
+  halo: true

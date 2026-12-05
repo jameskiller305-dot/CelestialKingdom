@@ -1,0 +1,15 @@
+name: CelestialKingdom
+version: '${project.version}'
+main: dev.celestialkingdom.CelestialKingdomPlugin
+api-version: '1.21'
+load: POSTWORLD
+description: The Celestial Kingdom - a peaceful heaven above the clouds that decides who is worthy of staying.
+commands:
+  celestial:
+    description: Celestial Kingdom admin command
+    usage: /celestial <give|tp|rebuild|crown>
+    permission: celestialkingdom.admin
+permissions:
+  celestialkingdom.admin:
+    description: Use /celestial
+    default: op
